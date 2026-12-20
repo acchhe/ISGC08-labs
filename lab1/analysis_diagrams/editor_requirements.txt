@@ -1,0 +1,12 @@
+Krav:
+
+1 - edit text
+2 - copy text
+3 - cut text
+4 - save file
+5 - save file as
+6 - exit application
+7 - open existing file
+8 - create new document
+9 - paste text
+10 - handle unsaved changes
